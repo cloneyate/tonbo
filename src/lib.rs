@@ -775,6 +775,10 @@ where
         Ok(())
     }
 
+    pub fn arrow_schema(&self) -> &Arc<arrow::datatypes::Schema> {
+        self.ctx.arrow_schema()
+    }
+
     /// Destroy [`DB`].
     ///
     /// **Note:** This will remove all wal and manifest file in the directory.
